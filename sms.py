@@ -89,14 +89,15 @@ print(f"""{B}
 {W}  [+] {G}VERSION   {W}: {W}1.0 (STABLE)
 {C}───────────────────────────────────────────────{W}""")
 
+
         print(f"\n  {B}[01]{W} SMS AVALANCHE")
         print(f"  {B}[02]{W} WHATSAPP STRIKE")
         print(f"  {B}[03]{W} HYBRID ATTACK {R}(SMS + WHATSAPP){W}")
         print(f"  {R}[00]{W} EXIT SYSTEM")
-
+        
         line()
         choice = input(f"{Y}  [?] APEX_BOMBER_INPUT >> {W}").strip()
-        
+
         if choice in ["1", "01"]: await run_bomber("sms")
         elif choice in ["2", "02"]: await run_bomber("wp")
         elif choice in ["3", "03"]: await run_bomber("multi")
