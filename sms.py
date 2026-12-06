@@ -70,18 +70,18 @@ async def main():
     while True:
         clear()
         print(f"""{B}
-        
-   /\   PPPP  EEEEE  X   X
-  /  \  P   P E      X X
- / /\ \ PPPP  EEEE    X
-/ ____ \ P    E      X X
-/_/  \_\ P    EEEEE X   X
+    _    ____  _______  __ 
+   / \  |  _ \| ____\ \/ /
+  / _ \ | |_) |  _|  \  / 
+ / ___ \|  __/| |___ /  \ 
+/_/   \_\_|   |_____/_/\_\ 
 
-BBBB  OOO  M   M BBBB  EEEEE RRRR
-B   B O O  MM MM B   B E     R   R
-BBBB  O O  M M M BBBB  EEEE  RRRR
-B   B O O  M   M B   B E     R R
-BBBB  OOO  M   M BBBB  EEEEE R  RR
+ ____   ___  __  __ ____  _____ ____
+| __ ) / _ \|  \/  | __ )| ____|  _ \
+|  _ \| | | | |\/| |  _ \|  _| | |_) |
+| |_) | |_| | |  | | |_) | |___|  _ <
+|____/ \___/|_|  |_|____/|_____|_| \_\
+
 
 {C}─────────────────────────────────────────────────
 {W}  [+] {G}CREATOR   {W}: {Y}MOHSIN RAZA
