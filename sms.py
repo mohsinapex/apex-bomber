@@ -4,7 +4,7 @@ import aiohttp
 import time
 import sys
 
-# --- API Endpoints ---
+# --- API
 API_SMS = "https://shadowscriptz.xyz/shadowapisv4/smsbomberapi.php"
 API_WP = "https://get-wp-creds-json-and-access-token.onrender.com/code"
 
@@ -69,26 +69,24 @@ async def run_bomber(mode):
 async def main():
     while True:
         clear()
-print(f"""{B}
-   _    ____  _____  __
-  / \\  |  _ \\| ____| \\ \\
- / _ \\ | |_) |  _|   | |
-/ ___ \\|  __/| |___  | |
-/_/   \\_\\_|  |_____| |_|
+        print(f"""{B}
+    _    ____  _______  __ 
+   / \  |  _ \| ____\ \/ /
+  / _ \ | |_) |  _|  \  / 
+ / ___ \|  __/| |___ /  \ 
+/_/   \_\_|   |_____/_/\_\ 
 
  ____   ___  __  __ ____  _____ ____
-| __ ) / _ \\|  \\/  | __ )| ____|  _ \\
-|  _ \\| | | | |\\/| |  _ \\|  _| | |_) |
+| __ ) / _ \|  \/  | __ )| ____|  _ \
+|  _ \| | | | |\/| |  _ \|  _| | |_) |
 | |_) | |_| | |  | | |_) | |___|  _ <
-|____/ \\___/|_|  |_|____/|_____|_| \\_\\
-
-{C}───────────────────────────────────────────────
+|____/ \___/|_|  |_|____/|_____|_| \_\
+{C}─────────────────────────────────────────────────────
 {W}  [+] {G}CREATOR   {W}: {Y}MOHSIN RAZA
 {W}  [+] {G}GITHUB    {W}: {B}@MOHSINAPEX
 {W}  [+] {G}TELEGRAM  {W}: {B}@MOHSINAPEX
 {W}  [+] {G}VERSION   {W}: {W}1.0 (STABLE)
-{C}───────────────────────────────────────────────{W}""")
-
+{C}─────────────────────────────────────────────────────{W}""")
 
         print(f"\n  {B}[01]{W} SMS AVALANCHE")
         print(f"  {B}[02]{W} WHATSAPP STRIKE")
