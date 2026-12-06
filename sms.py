@@ -21,7 +21,7 @@ def clear():
     os.system("clear" if os.name == "posix" else "cls")
 
 def line():
-    print(f"{B}─────────────────────────────────────────────────────{W}")
+    print(f"{B}────────────────────────────────────────────────{W}")
 
 async def call_api(session, mode, target):
     try:
@@ -82,12 +82,12 @@ async def main():
 | |_) | |_| | |  | | |_) | |___|  _ <
 |____/ \___/|_|  |_|____/|_____|_| \_\
 
-{C}───────────────────────────────────────────────────
+{C}────────────────────────────────────────────────
 {W}  [+] {G}CREATOR   {W}: {Y}MOHSIN RAZA
 {W}  [+] {G}GITHUB    {W}: {B}@MOHSINAPEX
 {W}  [+] {G}TELEGRAM  {W}: {B}@MOHSINAPEX
 {W}  [+] {G}VERSION   {W}: {W}1.0 (STABLE)
-{C}───────────────────────────────────────────────────{W}""")
+{C}────────────────────────────────────────────────{W}""")
 
         print(f"\n  {B}[01]{W} SMS AVALANCHE")
         print(f"  {B}[02]{W} WHATSAPP STRIKE")
