@@ -4,7 +4,7 @@ import aiohttp
 import time
 import sys
 
-# --- API
+# --- API Config ---
 API_SMS = "https://shadowscriptz.xyz/shadowapisv4/smsbomberapi.php"
 API_WP = "https://get-wp-creds-json-and-access-token.onrender.com/code"
 
@@ -21,7 +21,7 @@ def clear():
     os.system("clear" if os.name == "posix" else "cls")
 
 def line():
-    print(f"{B}────────────────────────────────────────────────{W}")
+    print(f"{B}─────────────────────────────────────────────────{W}")
 
 async def call_api(session, mode, target):
     try:
@@ -57,7 +57,7 @@ async def run_bomber(mode):
                     success += 1
 
                 # Dynamic Counter with more flair
-                sys.stdout.write(f"\r{G}  [+] APEX BOMBS HITS : {W}{success} {B}[{W}⚡{B}]{W}")
+                sys.stdout.write(f"\r{G}  [+] APEX HITS SENT : {W}{success} {B}[{W}⚡{B}]{W}")
                 sys.stdout.flush()
                 await asyncio.sleep(0.01)
         except KeyboardInterrupt:
@@ -69,29 +69,28 @@ async def run_bomber(mode):
 async def main():
     while True:
         clear()
+        # ASCII Art
         print(f"""{B}
-    _    ____  _______  __ 
-   / \  |  _ \| ____\ \/ /
-  / _ \ | |_) |  _|  \  / 
- / ___ \|  __/| |___ /  \ 
-/_/   \_\_|   |_____/_/\_\ 
+    _    ____  _______  __  __  __
+   / \  |  _ \| ____\ \/ / |  \/  |
+  / _ \ | |_) |  _|  \  /  | |\/| |
+ / ___ \|  __/| |___ /  \  | |  | |
+/_/   \_\_|   |_____/_/\_\ |_|  |_|
 
  ____   ___  __  __ ____  _____ ____
 | __ ) / _ \|  \/  | __ )| ____|  _ \
 |  _ \| | | | |\/| |  _ \|  _| | |_) |
 | |_) | |_| | |  | | |_) | |___|  _ <
-|____/ \___/|_|  |_|____/|_____|_| \_\
-
-{C}────────────────────────────────────────────────
+|____/ \___/|_|  |_|____/|_____|_| \_\ 
+{C}───────────────────────────────────────────────────
 {W}  [+] {G}CREATOR   {W}: {Y}MOHSIN RAZA
-{W}  [+] {G}GITHUB    {W}: {B}@MOHSINAPEX
 {W}  [+] {G}TELEGRAM  {W}: {B}@MOHSINAPEX
 {W}  [+] {G}VERSION   {W}: {W}1.0 (STABLE)
-{C}────────────────────────────────────────────────{W}""")
+{C}───────────────────────────────────────────────────{W}""")
 
-        print(f"\n  {B}[01]{W} SMS AVALANCHE")
+        print(f"\n  {B}[01]{W} SMS OVERLOAD")
         print(f"  {B}[02]{W} WHATSAPP STRIKE")
-        print(f"  {B}[03]{W} HYBRID ATTACK {R}(SMS + WHATSAPP){W}")
+        print(f"  {B}[03]{W} HYBRID ATTACK {R}(SMS + WP){W}")
         print(f"  {R}[00]{W} EXIT SYSTEM")
         
         line()
